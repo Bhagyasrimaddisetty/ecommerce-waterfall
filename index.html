@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEase — E-Commerce Platform</title>
+  <link rel="stylesheet" href="src/css/style.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">🛒 ShopEase</div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-icon" id="cart-btn" aria-label="Cart">
+          🛒 <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="btn-secondary" id="login-btn">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Everything You Need,<br/><span>Delivered Fast.</span></h1>
+      <p>Browse 1,000+ products across electronics, fashion, and home essentials.</p>
+      <a href="#products" class="btn-primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- SEARCH + FILTER -->
+  <section class="controls" id="products">
+    <div class="container">
+      <input type="text" id="search" placeholder="Search products..." class="search-input"/>
+      <div class="filters">
+        <button class="filter-btn active" data-cat="all">All</button>
+        <button class="filter-btn" data-cat="Electronics">Electronics</button>
+        <button class="filter-btn" data-cat="Fashion">Fashion</button>
+        <button class="filter-btn" data-cat="Home">Home</button>
+        <button class="filter-btn" data-cat="Books">Books</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total">Total: ₹<span id="cart-total">0</span></div>
+      <button class="btn-primary full-width" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <h2>Welcome Back</h2>
+      <p class="modal-sub">Sign in to your account</p>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email-input" placeholder="you@example.com"/>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password-input" placeholder="••••••••"/>
+      </div>
+      <div class="form-error" id="form-error"></div>
+      <button class="btn-primary full-width" id="submit-login">Sign In</button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <p>© 2025 ShopEase · Built with Waterfall SDLC methodology · Bhagya Sri</p>
+  </footer>
+
+  <script src="src/js/app.js"></script>
+</body>
+</html>
